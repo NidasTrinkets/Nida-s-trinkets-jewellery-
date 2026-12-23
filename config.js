@@ -1,12 +1,7 @@
-/* Public browser configuration.
-   Never put a Supabase service-role or secret key here. */
-
 window.NIDAS_CONFIG = {
-  supabaseUrl: 'PASTE_YOUR_SUPABASE_PROJECT_URL_HERE',
-  supabaseAnonKey: 'PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY_HERE',
-
+  supabaseUrl: 'https://ruabfsvlpqmnvtmfcfhg.supabase.co',
+  supabaseAnonKey: 'sb_publishable_pPjw6urCiCbdkmAMJ-KqaA___2irG65',
   whatsappNumber: '918317662701',
-
   ownerLoginId: 'Nibu786',
   ownerEmail: 'nidahussain6567@gmail.com'
 };
