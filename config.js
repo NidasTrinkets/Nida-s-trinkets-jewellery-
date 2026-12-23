@@ -4,5 +4,6 @@ window.NIDAS_CONFIG = {
   supabaseAnonKey: 'PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY_HERE',
   whatsappNumber: '918317662701',
   ownerLoginId: 'Nibu786',
+  ownerLoginId: 'Niddu9036'
   ownerEmail: 'nidahussain6567@gmail.com'
 };
